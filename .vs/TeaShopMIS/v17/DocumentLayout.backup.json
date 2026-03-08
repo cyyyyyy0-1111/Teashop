@@ -1,0 +1,284 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\visua studio\\2025.9.20\\TeaShopMIS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{55FC2D01-9FDB-4535-BDB0-AC510B61AC19}|TeaShopMIS\\TeaShopMIS.csproj|D:\\visua studio\\2025.9.20\\TeaShopMIS\\teashopmis\\orderform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55FC2D01-9FDB-4535-BDB0-AC510B61AC19}|TeaShopMIS\\TeaShopMIS.csproj|solutionrelative:teashopmis\\orderform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55FC2D01-9FDB-4535-BDB0-AC510B61AC19}|TeaShopMIS\\TeaShopMIS.csproj|D:\\visua studio\\2025.9.20\\TeaShopMIS\\teashopmis\\teainfoform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55FC2D01-9FDB-4535-BDB0-AC510B61AC19}|TeaShopMIS\\TeaShopMIS.csproj|solutionrelative:teashopmis\\teainfoform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55FC2D01-9FDB-4535-BDB0-AC510B61AC19}|TeaShopMIS\\TeaShopMIS.csproj|D:\\visua studio\\2025.9.20\\TeaShopMIS\\teashopmis\\userinfoform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55FC2D01-9FDB-4535-BDB0-AC510B61AC19}|TeaShopMIS\\TeaShopMIS.csproj|solutionrelative:teashopmis\\userinfoform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55FC2D01-9FDB-4535-BDB0-AC510B61AC19}|TeaShopMIS\\TeaShopMIS.csproj|D:\\visua studio\\2025.9.20\\TeaShopMIS\\teashopmis\\userinfoform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{55FC2D01-9FDB-4535-BDB0-AC510B61AC19}|TeaShopMIS\\TeaShopMIS.csproj|solutionrelative:teashopmis\\userinfoform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55FC2D01-9FDB-4535-BDB0-AC510B61AC19}|TeaShopMIS\\TeaShopMIS.csproj|D:\\visua studio\\2025.9.20\\TeaShopMIS\\teashopmis\\orderform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{55FC2D01-9FDB-4535-BDB0-AC510B61AC19}|TeaShopMIS\\TeaShopMIS.csproj|solutionrelative:teashopmis\\orderform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55FC2D01-9FDB-4535-BDB0-AC510B61AC19}|TeaShopMIS\\TeaShopMIS.csproj|D:\\visua studio\\2025.9.20\\TeaShopMIS\\teashopmis\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55FC2D01-9FDB-4535-BDB0-AC510B61AC19}|TeaShopMIS\\TeaShopMIS.csproj|solutionrelative:teashopmis\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55FC2D01-9FDB-4535-BDB0-AC510B61AC19}|TeaShopMIS\\TeaShopMIS.csproj|D:\\visua studio\\2025.9.20\\TeaShopMIS\\teashopmis\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{55FC2D01-9FDB-4535-BDB0-AC510B61AC19}|TeaShopMIS\\TeaShopMIS.csproj|solutionrelative:teashopmis\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55FC2D01-9FDB-4535-BDB0-AC510B61AC19}|TeaShopMIS\\TeaShopMIS.csproj|D:\\visua studio\\2025.9.20\\TeaShopMIS\\teashopmis\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55FC2D01-9FDB-4535-BDB0-AC510B61AC19}|TeaShopMIS\\TeaShopMIS.csproj|solutionrelative:teashopmis\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55FC2D01-9FDB-4535-BDB0-AC510B61AC19}|TeaShopMIS\\TeaShopMIS.csproj|d:\\visua studio\\2025.9.20\\teashopmis\\teashopmis\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{55FC2D01-9FDB-4535-BDB0-AC510B61AC19}|TeaShopMIS\\TeaShopMIS.csproj|solutionrelative:teashopmis\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55FC2D01-9FDB-4535-BDB0-AC510B61AC19}|TeaShopMIS\\TeaShopMIS.csproj|D:\\visua studio\\2025.9.20\\TeaShopMIS\\teashopmis\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55FC2D01-9FDB-4535-BDB0-AC510B61AC19}|TeaShopMIS\\TeaShopMIS.csproj|solutionrelative:teashopmis\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55FC2D01-9FDB-4535-BDB0-AC510B61AC19}|TeaShopMIS\\TeaShopMIS.csproj|D:\\visua studio\\2025.9.20\\TeaShopMIS\\teashopmis\\orderform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55FC2D01-9FDB-4535-BDB0-AC510B61AC19}|TeaShopMIS\\TeaShopMIS.csproj|solutionrelative:teashopmis\\orderform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55FC2D01-9FDB-4535-BDB0-AC510B61AC19}|TeaShopMIS\\TeaShopMIS.csproj|D:\\visua studio\\2025.9.20\\TeaShopMIS\\teashopmis\\datawork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55FC2D01-9FDB-4535-BDB0-AC510B61AC19}|TeaShopMIS\\TeaShopMIS.csproj|solutionrelative:teashopmis\\datawork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55FC2D01-9FDB-4535-BDB0-AC510B61AC19}|TeaShopMIS\\TeaShopMIS.csproj|D:\\visua studio\\2025.9.20\\TeaShopMIS\\teashopmis\\teainfoform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{55FC2D01-9FDB-4535-BDB0-AC510B61AC19}|TeaShopMIS\\TeaShopMIS.csproj|solutionrelative:teashopmis\\teainfoform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55FC2D01-9FDB-4535-BDB0-AC510B61AC19}|TeaShopMIS\\TeaShopMIS.csproj|D:\\visua studio\\2025.9.20\\TeaShopMIS\\teashopmis\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55FC2D01-9FDB-4535-BDB0-AC510B61AC19}|TeaShopMIS\\TeaShopMIS.csproj|solutionrelative:teashopmis\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55FC2D01-9FDB-4535-BDB0-AC510B61AC19}|TeaShopMIS\\TeaShopMIS.csproj|D:\\visua studio\\2025.9.20\\TeaShopMIS\\teashopmis\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55FC2D01-9FDB-4535-BDB0-AC510B61AC19}|TeaShopMIS\\TeaShopMIS.csproj|solutionrelative:teashopmis\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55FC2D01-9FDB-4535-BDB0-AC510B61AC19}|TeaShopMIS\\TeaShopMIS.csproj|D:\\visua studio\\2025.9.20\\TeaShopMIS\\teashopmis\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{55FC2D01-9FDB-4535-BDB0-AC510B61AC19}|TeaShopMIS\\TeaShopMIS.csproj|solutionrelative:teashopmis\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OrderForm.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\visua studio\\2025.9.20\\TeaShopMIS\\TeaShopMIS\\OrderForm.cs",
+              "RelativeDocumentMoniker": "TeaShopMIS\\OrderForm.cs",
+              "ToolTip": "D:\\visua studio\\2025.9.20\\TeaShopMIS\\TeaShopMIS\\OrderForm.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "TeaShopMIS\\OrderForm.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T11:22:58.015Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form1.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\visua studio\\2025.9.20\\TeaShopMIS\\TeaShopMIS\\Form1.cs",
+              "RelativeDocumentMoniker": "TeaShopMIS\\Form1.cs",
+              "ToolTip": "D:\\visua studio\\2025.9.20\\TeaShopMIS\\TeaShopMIS\\Form1.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "TeaShopMIS\\Form1.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T02:12:10.609Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\visua studio\\2025.9.20\\TeaShopMIS\\TeaShopMIS\\Form1.cs",
+              "RelativeDocumentMoniker": "TeaShopMIS\\Form1.cs",
+              "ToolTip": "D:\\visua studio\\2025.9.20\\TeaShopMIS\\TeaShopMIS\\Form1.cs",
+              "RelativeToolTip": "TeaShopMIS\\Form1.cs",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAiwH4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T02:23:44.199Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserInfoForm.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\visua studio\\2025.9.20\\TeaShopMIS\\TeaShopMIS\\UserInfoForm.cs",
+              "RelativeDocumentMoniker": "TeaShopMIS\\UserInfoForm.cs",
+              "ToolTip": "D:\\visua studio\\2025.9.20\\TeaShopMIS\\TeaShopMIS\\UserInfoForm.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "TeaShopMIS\\UserInfoForm.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T02:24:30.259Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserInfoForm.cs",
+              "DocumentMoniker": "D:\\visua studio\\2025.9.20\\TeaShopMIS\\TeaShopMIS\\UserInfoForm.cs",
+              "RelativeDocumentMoniker": "TeaShopMIS\\UserInfoForm.cs",
+              "ToolTip": "D:\\visua studio\\2025.9.20\\TeaShopMIS\\TeaShopMIS\\UserInfoForm.cs",
+              "RelativeToolTip": "TeaShopMIS\\UserInfoForm.cs",
+              "ViewState": "AgIAAFgBAAAAAAAAAAAkwGsBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T03:03:46.083Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TeaInfoForm.cs",
+              "DocumentMoniker": "D:\\visua studio\\2025.9.20\\TeaShopMIS\\TeaShopMIS\\TeaInfoForm.cs",
+              "RelativeDocumentMoniker": "TeaShopMIS\\TeaInfoForm.cs",
+              "ToolTip": "D:\\visua studio\\2025.9.20\\TeaShopMIS\\TeaShopMIS\\TeaInfoForm.cs",
+              "RelativeToolTip": "TeaShopMIS\\TeaInfoForm.cs",
+              "ViewState": "AgIAACIBAAAAAAAAAAAgwDMBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T02:46:24.541Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OrderForm.cs",
+              "DocumentMoniker": "D:\\visua studio\\2025.9.20\\TeaShopMIS\\TeaShopMIS\\OrderForm.cs",
+              "RelativeDocumentMoniker": "TeaShopMIS\\OrderForm.cs",
+              "ToolTip": "D:\\visua studio\\2025.9.20\\TeaShopMIS\\TeaShopMIS\\OrderForm.cs",
+              "RelativeToolTip": "TeaShopMIS\\OrderForm.cs",
+              "ViewState": "AgIAAPYCAAAAAAAAAAAiwAgDAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T11:23:08.124Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "D:\\visua studio\\2025.9.20\\TeaShopMIS\\TeaShopMIS\\MainForm.cs",
+              "RelativeDocumentMoniker": "TeaShopMIS\\MainForm.cs",
+              "ToolTip": "D:\\visua studio\\2025.9.20\\TeaShopMIS\\TeaShopMIS\\MainForm.cs",
+              "RelativeToolTip": "TeaShopMIS\\MainForm.cs",
+              "ViewState": "AgIAAGIAAAAAAAAAAAAiwHQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T02:27:33.879Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MainForm.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\visua studio\\2025.9.20\\TeaShopMIS\\TeaShopMIS\\MainForm.cs",
+              "RelativeDocumentMoniker": "TeaShopMIS\\MainForm.cs",
+              "ToolTip": "D:\\visua studio\\2025.9.20\\TeaShopMIS\\TeaShopMIS\\MainForm.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "TeaShopMIS\\MainForm.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T02:25:51.598Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "D:\\visua studio\\2025.9.20\\TeaShopMIS\\TeaShopMIS\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "TeaShopMIS\\Form1.Designer.cs",
+              "ToolTip": "D:\\visua studio\\2025.9.20\\TeaShopMIS\\TeaShopMIS\\Form1.Designer.cs",
+              "RelativeToolTip": "TeaShopMIS\\Form1.Designer.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAmwIMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T03:20:28.722Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DataWork.cs",
+              "DocumentMoniker": "D:\\visua studio\\2025.9.20\\TeaShopMIS\\TeaShopMIS\\DataWork.cs",
+              "RelativeDocumentMoniker": "TeaShopMIS\\DataWork.cs",
+              "ToolTip": "D:\\visua studio\\2025.9.20\\TeaShopMIS\\TeaShopMIS\\DataWork.cs",
+              "RelativeToolTip": "TeaShopMIS\\DataWork.cs",
+              "ViewState": "AgIAANQAAAAAAAAAAAAIwOMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T02:18:12.986Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "OrderForm.Designer.cs",
+              "DocumentMoniker": "D:\\visua studio\\2025.9.20\\TeaShopMIS\\TeaShopMIS\\OrderForm.Designer.cs",
+              "RelativeDocumentMoniker": "TeaShopMIS\\OrderForm.Designer.cs",
+              "ToolTip": "D:\\visua studio\\2025.9.20\\TeaShopMIS\\TeaShopMIS\\OrderForm.Designer.cs",
+              "RelativeToolTip": "TeaShopMIS\\OrderForm.Designer.cs",
+              "ViewState": "AgIAABoCAAAAAAAAAAAiwCoCAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T11:23:24.469Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "TeaInfoForm.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\visua studio\\2025.9.20\\TeaShopMIS\\TeaShopMIS\\TeaInfoForm.cs",
+              "RelativeDocumentMoniker": "TeaShopMIS\\TeaInfoForm.cs",
+              "ToolTip": "D:\\visua studio\\2025.9.20\\TeaShopMIS\\TeaShopMIS\\TeaInfoForm.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "TeaShopMIS\\TeaInfoForm.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T02:29:49.233Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MainForm.Designer.cs",
+              "DocumentMoniker": "D:\\visua studio\\2025.9.20\\TeaShopMIS\\TeaShopMIS\\MainForm.Designer.cs",
+              "RelativeDocumentMoniker": "TeaShopMIS\\MainForm.Designer.cs",
+              "ToolTip": "D:\\visua studio\\2025.9.20\\TeaShopMIS\\TeaShopMIS\\MainForm.Designer.cs",
+              "RelativeToolTip": "TeaShopMIS\\MainForm.Designer.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAIwJoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T03:34:14.965Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\visua studio\\2025.9.20\\TeaShopMIS\\TeaShopMIS\\Program.cs",
+              "RelativeDocumentMoniker": "TeaShopMIS\\Program.cs",
+              "ToolTip": "D:\\visua studio\\2025.9.20\\TeaShopMIS\\TeaShopMIS\\Program.cs",
+              "RelativeToolTip": "TeaShopMIS\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T02:51:33.674Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "App.config",
+              "DocumentMoniker": "D:\\visua studio\\2025.9.20\\TeaShopMIS\\TeaShopMIS\\App.config",
+              "RelativeDocumentMoniker": "TeaShopMIS\\App.config",
+              "ToolTip": "D:\\visua studio\\2025.9.20\\TeaShopMIS\\TeaShopMIS\\App.config",
+              "RelativeToolTip": "TeaShopMIS\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-12-16T02:16:54.845Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
